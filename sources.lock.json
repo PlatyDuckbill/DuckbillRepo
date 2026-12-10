@@ -1,15 +1,15 @@
 [
   {
     "InternalName": "DuckbillTweak",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.5.1.0",
     "Repository": "PlatyDuckbill/DuckbillTweak",
-    "SourceCommit": "4ee5ba4d68a2ec3008df99c4715669918b0809cb",
-    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillTweak/4ee5ba4d68a2ec3008df99c4715669918b0809cb/repo/release.json",
-    "ManifestSha256": "acf6ef1f600c6319c99fb58eed3eeda7a430b24a40448d55ecf09b57245b5652",
-    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillTweak/releases/tag/v0.5.0.0",
-    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillTweak/releases/download/v0.5.0.0/DuckbillTweak-0.5.0.0.zip",
-    "ZipSha256": "6cc20ae150621488ce17352264806c430d5007cf0cd7f30cc887edcb87182a94",
-    "ZipSize": 555990,
+    "SourceCommit": "b1919c85e73afc48f20aa26ca95cca539cc97d53",
+    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillTweak/b1919c85e73afc48f20aa26ca95cca539cc97d53/repo/release.json",
+    "ManifestSha256": "3fe1dca8c788a3e87e1d9cf0ffc2557380ade5f331e1758201901ce9c90adb02",
+    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillTweak/releases/tag/v0.5.1.0",
+    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillTweak/releases/download/v0.5.1.0/DuckbillTweak-0.5.1.0.zip",
+    "ZipSha256": "2189a0de9ce00442b72e8a0560468be278132be9894a519aa2c67f61ea81a6a6",
+    "ZipSize": 575630,
     "IconSha256": "853f8a8ce08e97332156e4ab5298927f73e135944223c77d766f3863dd103a3d"
   },
   {
