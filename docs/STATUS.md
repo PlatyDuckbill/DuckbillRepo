@@ -2,7 +2,7 @@
 
 갱신: 2026-12-11
 
-- 2026-12-11: DuckbillDock 0.1.0.1 갱신. /dbfs 등 등록된 플러그인 명령과 인수를 지원한다. 소스 태그 001707a, 배포 객체 3c8a5ca. 공개 ZIP SHA256 fb32197cf1624dd97a83770ab6a87d267a63b3bd876c19bc6e7b5b178d7ae2ab, ZIP/체크섬/JSON·DLL/아이콘 검사 및 sync.ps1/-Check 통과. 다른 플러그인 항목은 유지했다. Actions와 공개 목록 최종 확인을 진행한다. 인게임 미확인.
+- 2026-12-11: DuckbillDock 0.1.0.1 갱신. /dbfs 등 등록된 플러그인 명령과 인수를 지원한다. 소스 태그 001707a, 배포 객체 3c8a5ca. 공개 ZIP SHA256 fb32197cf1624dd97a83770ab6a87d267a63b3bd876c19bc6e7b5b178d7ae2ab, ZIP/체크섬/JSON·DLL/아이콘 검사 및 sync.ps1/-Check 통과. 다른 플러그인 항목은 유지했다. Actions https://github.com/PlatyDuckbill/DuckbillRepo/actions/runs/48806801653 성공. 고정 커밋 및 실제 main 공개 목록의 Dock 0.1.0.1 전체 필드가 원본과 일치한다. 인게임 미확인.
 
 
 - 2026-12-11: 사용자 요청으로 DuckbillDock 0.1.0.0을 공용 목록에 등록했다. Dock 단일 배포 객체 a54b580e9d8bc34a6124f561a2776943491d4237/repo/release.json, 공개 버전 ZIP/SHA256/JSON·DLL 메타데이터/태그 아이콘 검증과 sync.ps1 및 -Check를 통과했다. ZIP SHA256 ef9ec4897e725f3f4b3a5d39a4f91d2312381904368c0ec3cb5f965fe4bd195f. 기존 Tweak 0.5.1.0·Fisher 0.10.6.0·Calendar 0.6.0.0 항목/출처는 변경되지 않았고 Relic 첫 배포 대기를 유지한다. Actions https://github.com/PlatyDuckbill/DuckbillRepo/actions/runs/48801962499 성공. 고정 커밋 익명 공개 목록 HTTP 200·Dock 21필드 원본 일치와 API main 반영을 확인했다. main raw 주소는 확인 시점 CDN 캐시로 이전 목록을 반환하여 캐시 갱신 대기다. 실제 Dalamud 설치/인게임 확인은 별도다.
