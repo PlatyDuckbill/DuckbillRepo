@@ -37,5 +37,18 @@
     "ZipSha256": "62e43771841596fdcb23f2e3cc05064f82fd417ea81e7897799980f11c574092",
     "ZipSize": 513755,
     "IconSha256": "31bd9f2c6613ed8f50e88480bb759ea094ab3a3583029085551a489fe88502b2"
+  },
+  {
+    "InternalName": "DuckbillDock",
+    "AssemblyVersion": "0.1.0.0",
+    "Repository": "PlatyDuckbill/DuckbillDock",
+    "SourceCommit": "a54b580e9d8bc34a6124f561a2776943491d4237",
+    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillDock/a54b580e9d8bc34a6124f561a2776943491d4237/repo/release.json",
+    "ManifestSha256": "056d778404ef1ce625ef7f2eb6eb267927ddde078ccb6c21dd8927a1fbd5f1e7",
+    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillDock/releases/tag/v0.1.0.0",
+    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillDock/releases/download/v0.1.0.0/DuckbillDock-0.1.0.0.zip",
+    "ZipSha256": "ef9ec4897e725f3f4b3a5d39a4f91d2312381904368c0ec3cb5f965fe4bd195f",
+    "ZipSize": 321743,
+    "IconSha256": "b6145c8cc6f97b070bba0ebe54074807dbd0f33d0e98b3983acd5b59030bdfef"
   }
 ]

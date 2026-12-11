@@ -22,5 +22,11 @@
     "Repository": "PlatyDuckbill/DuckbillCalendar",
     "Branch": "main",
     "ManifestPath": "repo/release.json"
+  },
+  {
+    "InternalName": "DuckbillDock",
+    "Repository": "PlatyDuckbill/DuckbillDock",
+    "Branch": "main",
+    "ManifestPath": "repo/release.json"
   }
 ]
