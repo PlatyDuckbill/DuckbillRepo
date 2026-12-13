@@ -27,15 +27,15 @@
   },
   {
     "InternalName": "DuckbillCalendar",
-    "AssemblyVersion": "0.6.0.0",
+    "AssemblyVersion": "0.6.0.1",
     "Repository": "PlatyDuckbill/DuckbillCalendar",
-    "SourceCommit": "c9e6322e76da338851ca00f202c316ba408c70f5",
-    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillCalendar/c9e6322e76da338851ca00f202c316ba408c70f5/repo/release.json",
-    "ManifestSha256": "5770a8b716b2d5b1407200474fa02006309828455ae30e315d9e3e5d3e4684b8",
-    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillCalendar/releases/tag/v0.6.0.0",
-    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillCalendar/releases/download/v0.6.0.0/DuckbillCalendar-0.6.0.0.zip",
-    "ZipSha256": "62e43771841596fdcb23f2e3cc05064f82fd417ea81e7897799980f11c574092",
-    "ZipSize": 513755,
+    "SourceCommit": "f681a2b538e0e5c1811f72a6bad9c0999c4c6632",
+    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillCalendar/f681a2b538e0e5c1811f72a6bad9c0999c4c6632/repo/release.json",
+    "ManifestSha256": "f3807f9780da3e3bd876c8826bf6e48221ddd54888874f61333e4344b0f4664b",
+    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillCalendar/releases/tag/v0.6.0.1",
+    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillCalendar/releases/download/v0.6.0.1/DuckbillCalendar-0.6.0.1.zip",
+    "ZipSha256": "cf79b950927a531acceebb60aceb7ec9f5c46403e9fb09e70cd2f84129c307f2",
+    "ZipSize": 514237,
     "IconSha256": "31bd9f2c6613ed8f50e88480bb759ea094ab3a3583029085551a489fe88502b2"
   },
   {
