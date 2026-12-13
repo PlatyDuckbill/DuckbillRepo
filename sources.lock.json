@@ -14,15 +14,15 @@
   },
   {
     "InternalName": "DuckbillFisher",
-    "AssemblyVersion": "0.10.7.1",
+    "AssemblyVersion": "0.10.7.2",
     "Repository": "PlatyDuckbill/DuckbillFisher",
-    "SourceCommit": "036eb6d37739e2869d04ff6618bb579de82f0777",
-    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillFisher/036eb6d37739e2869d04ff6618bb579de82f0777/repo/release.json",
-    "ManifestSha256": "54851a3cd6001d9e98e48c4e8e90474d6315e4a2a9a1106fdab5dbd1197923a3",
-    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillFisher/releases/tag/v0.10.7.1",
-    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillFisher/releases/download/v0.10.7.1/DuckbillFisher-0.10.7.1.zip",
-    "ZipSha256": "9dbed9e20800b5c3b1c66e11a97950596f3f5fffc5be79767680261375705f02",
-    "ZipSize": 814486,
+    "SourceCommit": "8b4577cce8ef7bd661c7e7564cfbfc9da23e04d0",
+    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillFisher/8b4577cce8ef7bd661c7e7564cfbfc9da23e04d0/repo/release.json",
+    "ManifestSha256": "31d34a5868b4e85fcf959a35b415896853448dfa5f2c7441982cff32d0e1d730",
+    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillFisher/releases/tag/v0.10.7.2",
+    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillFisher/releases/download/v0.10.7.2/DuckbillFisher-0.10.7.2.zip",
+    "ZipSha256": "8302b4e17cc493512f064aa28eb044f7de685345a99087b1bf5013e8b3ecf79e",
+    "ZipSize": 814894,
     "IconSha256": "8ff74ceb96779df1630d2c5b88b0f7aee13e3f75094e4abbe1de207fe2951081"
   },
   {
