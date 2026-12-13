@@ -1,6 +1,8 @@
 # 현재 상태
 
-갱신: 2026-12-11
+갱신: 2026-12-13
+
+- 2026-12-13: Calendar0.6.0.1 콜론 없는 시간 입력을 반영했다. 태그 소스 ff3e0fc, 설치 원본 f681a2b, 공용 목록15339bb. 공개 ZIP514,237바이트·SHA256 cf79b950927a531acceebb60aceb7ec9f5c46403e9fb09e70cd2f84129c307f2 및 체크섬/JSON·DLL/태그 아이콘을 검증한 뒤 sync.ps1/-Check를 통과했다. [동기화49116226033](https://github.com/PlatyDuckbill/DuckbillRepo/actions/runs/49116226033) 성공. 고정 커밋과 실제 main 공개 목록의 Calendar22필드가 원본과 일치한다. Tweak0.5.1.0·Fisher0.10.7.2·Dock0.1.0.1과 Relic 첫 배포 대기를 유지했다. 실제 Dalamud 설치/인게임 확인은 별도다.
 
 - 2026-12-11: DuckbillDock 0.1.0.1 갱신. /dbfs 등 등록된 플러그인 명령과 인수를 지원한다. 소스 태그 001707a, 배포 객체 3c8a5ca. 공개 ZIP SHA256 fb32197cf1624dd97a83770ab6a87d267a63b3bd876c19bc6e7b5b178d7ae2ab, ZIP/체크섬/JSON·DLL/아이콘 검사 및 sync.ps1/-Check 통과. 다른 플러그인 항목은 유지했다. Actions https://github.com/PlatyDuckbill/DuckbillRepo/actions/runs/48806801653 성공. 고정 커밋 및 실제 main 공개 목록의 Dock 0.1.0.1 전체 필드가 원본과 일치한다. 인게임 미확인.
 
