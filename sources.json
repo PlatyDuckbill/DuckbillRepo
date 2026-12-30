@@ -28,5 +28,11 @@
     "Repository": "PlatyDuckbill/DuckbillDock",
     "Branch": "main",
     "ManifestPath": "repo/release.json"
+  },
+  {
+    "InternalName": "DuckbillLedger",
+    "Repository": "PlatyDuckbill/DuckbillLedger",
+    "Branch": "main",
+    "ManifestPath": "repo/release.json"
   }
 ]

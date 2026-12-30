@@ -2,7 +2,7 @@
 
 [![Sync plugin repository](https://github.com/PlatyDuckbill/DuckbillRepo/actions/workflows/sync.yml/badge.svg)](https://github.com/PlatyDuckbill/DuckbillRepo/actions/workflows/sync.yml)
 
-한국 FFXIV용 **DuckbillTweak**, **DuckbillFisher**, **DuckbillCalendar**, **DuckbillDock**, **DuckbillRelic**의 공용 Dalamud 설치 목록입니다.
+한국 FFXIV용 **DuckbillTweak**, **DuckbillFisher**, **DuckbillCalendar**, **DuckbillDock**, **DuckbillLedger**, **DuckbillRelic**의 공용 Dalamud 설치 목록입니다.
 각 플러그인은 별도로 설치·업데이트하며, 소스와 Release ZIP은 각자의 저장소에서 관리합니다.
 
 ## 설치
@@ -22,6 +22,7 @@ https://raw.githubusercontent.com/PlatyDuckbill/DuckbillRepo/main/pluginmaster.j
 | DuckbillFisher | 물고기 검색, 출현 일정, 미끼 준비와 낚시 기록 | [DuckbillFisher](https://github.com/PlatyDuckbill/DuckbillFisher) |
 | DuckbillCalendar | 한국 서비스 주요 일정, 개인·공격대 일정과 이용권 만료일 | [DuckbillCalendar](https://github.com/PlatyDuckbill/DuckbillCalendar) |
 | DuckbillDock | 고정 격자 단축바, 아이콘 선택과 명령·매크로 실행 | [DuckbillDock](https://github.com/PlatyDuckbill/DuckbillDock) |
+| DuckbillLedger | 길이 어디서 들어오고 어디로 나갔는지 자동 기록 (베타) | [DuckbillLedger](https://github.com/PlatyDuckbill/DuckbillLedger) |
 | DuckbillRelic | 직업별 레릭 무기·도구 진행과 남은 재료 (첫 배포 준비 중, 아직 목록에 없음) | [DuckbillRelic](https://github.com/PlatyDuckbill/DuckbillRelic) |
 
 기존 Tweak/Fisher의 개별 `main/repo/pluginmaster.json` URL은 종료합니다.
