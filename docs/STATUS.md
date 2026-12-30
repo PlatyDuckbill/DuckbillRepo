@@ -1,6 +1,8 @@
 # 현재 상태
 
-갱신: 2026-12-13
+갱신: 2026-12-30
+
+- 2026-12-30: Calendar0.6.0.2 날짜 선택·상세 화면 개선을 반영했다. 태그 소스10082f7, 설치 원본291d7c6, 공용 목록1141bc9. 공개 ZIP515,444바이트·SHA256 `223867daf12971a15c5e50489de79c54d8cdc8929362142b9abee64fb0c049a4` 및 체크섬/JSON·DLL/태그 아이콘 검증 후 sync.ps1/-Check를 통과했다. [동기화52737219773](https://github.com/PlatyDuckbill/DuckbillRepo/actions/runs/52737219773) 성공. 고정 커밋과 실제 main 공개 목록의 Calendar22필드가 단일 배포 원본과 일치한다. 다른 플러그인 항목과 Relic 첫 배포 대기를 보존했다. 실제 Dalamud 설치/인게임 확인은 별도다.
 
 - 2026-12-13: Calendar0.6.0.1 콜론 없는 시간 입력을 반영했다. 태그 소스 ff3e0fc, 설치 원본 f681a2b, 공용 목록15339bb. 공개 ZIP514,237바이트·SHA256 cf79b950927a531acceebb60aceb7ec9f5c46403e9fb09e70cd2f84129c307f2 및 체크섬/JSON·DLL/태그 아이콘을 검증한 뒤 sync.ps1/-Check를 통과했다. [동기화49116226033](https://github.com/PlatyDuckbill/DuckbillRepo/actions/runs/49116226033) 성공. 고정 커밋과 실제 main 공개 목록의 Calendar22필드가 원본과 일치한다. Tweak0.5.1.0·Fisher0.10.7.2·Dock0.1.0.1과 Relic 첫 배포 대기를 유지했다. 실제 Dalamud 설치/인게임 확인은 별도다.
 
