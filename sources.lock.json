@@ -53,15 +53,15 @@
   },
   {
     "InternalName": "DuckbillLedger",
-    "AssemblyVersion": "0.5.7.0",
+    "AssemblyVersion": "0.6.2.0",
     "Repository": "PlatyDuckbill/DuckbillLedger",
-    "SourceCommit": "88ee812f5a4b5a5cb58331c75e1950abf0572fa3",
-    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillLedger/88ee812f5a4b5a5cb58331c75e1950abf0572fa3/repo/release.json",
-    "ManifestSha256": "c106473922b68758fcd918d1e3203d55ed9f0e4fd28f86b3ddf24249139e80d2",
-    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillLedger/releases/tag/v0.5.7.0",
-    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillLedger/releases/download/v0.5.7.0/DuckbillLedger-0.5.7.0.zip",
-    "ZipSha256": "f50c94c654f470d7d3ea30fe5c90d10576ca4c3961a0b330e0e989f3187fc796",
-    "ZipSize": 2416444,
+    "SourceCommit": "a57acaa28810c5eea6496b94f947d75357325e4d",
+    "ManifestUrl": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillLedger/a57acaa28810c5eea6496b94f947d75357325e4d/repo/release.json",
+    "ManifestSha256": "b255f1601c35ddb0a9da8f916780986bf2101d96365bae90ae17e597b474bf87",
+    "ReleaseUrl": "https://github.com/PlatyDuckbill/DuckbillLedger/releases/tag/v0.6.2.0",
+    "DownloadUrl": "https://github.com/PlatyDuckbill/DuckbillLedger/releases/download/v0.6.2.0/DuckbillLedger-0.6.2.0.zip",
+    "ZipSha256": "83b4e62729008097aadae87b7ce7aaff5e455805d2e95724768854249c067722",
+    "ZipSize": 2455917,
     "IconSha256": "8321c6043ab5427c207eb7b5e0eb4ed25d5c6618db435dae20cd16eb848d084a"
   }
 ]
